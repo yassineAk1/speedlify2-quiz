@@ -1,0 +1,264 @@
+{
+  "url": "https://quiz-11ty.netlify.app/",
+  "name": "11ty",
+  "group": "quiz",
+  "groupName": "Quiz",
+  "timestamp": 1797718402888,
+  "date": "2026-12-19T22:13:22.888Z",
+  "runId": "2026-12-19T22-13-14-832Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 45898,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 100,
+    "spread": 27,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://quiz-11ty.netlify.app/",
+    "finalUrl": "https://quiz-11ty.netlify.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 768,
+      "lcp": 768,
+      "si": 768,
+      "tbt": 0,
+      "tti": 768,
+      "cls": 0.003,
+      "ttfb": 603,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 3,
+      "networkRtt": 0,
+      "networkServerLatency": 3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.4,
+      "elementRenderDelay": 31.7
+    },
+    "weight": {
+      "total": 237230,
+      "requests": 7,
+      "mainDocument": 2546,
+      "byType": {
+        "total": {
+          "bytes": 237230,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 219888,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 12057,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 2546,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 2037,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 702,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 201.9,
+      "byGroup": {
+        "other": 98.6,
+        "styleLayout": 44.6,
+        "scriptEvaluation": 36.1,
+        "paintCompositeRender": 8.8,
+        "parseHTML": 8.1,
+        "scriptParseCompile": 5.7
+      },
+      "bootupMs": 39.8,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 108,
+      "depth": 7,
+      "maxChildren": 5
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 11112.616666666667,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 12,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 7,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 10
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2894,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T22:13:43.093Z",
+      "runtimeMs": 6078.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 97.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MA85X4XFNTPGBQMB8EMM1QFM"
+    },
+    "violations": 0,
+    "passes": 294,
+    "incomplete": 3,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f7726277cb7a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"754df680a1c91fb084d371266384611e-ssl\""
+        }
+      },
+      {
+        "hash": "f7726277cb7a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"754df680a1c91fb084d371266384611e-ssl\""
+        }
+      },
+      {
+        "hash": "f7726277cb7a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"754df680a1c91fb084d371266384611e-ssl\""
+        }
+      },
+      {
+        "hash": "f7726277cb7a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "22",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535979",
+          "etag": "W/\"754df680a1c91fb084d371266384611e-ssl\""
+        }
+      },
+      {
+        "hash": "f7726277cb7a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535961",
+          "etag": "W/\"754df680a1c91fb084d371266384611e-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
