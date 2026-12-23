@@ -1,45 +1,45 @@
 {
-  "timestamp": 1797902979227,
+  "timestamp": 1797992805151,
   "height": 500,
   "width": 250,
-  "settledAt": 3038,
+  "settledAt": 3033,
   "throttlingMethod": "devtools",
   "markers": {
-    "ttfb": 1128,
-    "fcp": 1263,
-    "lcp": 1263
+    "ttfb": 1127,
+    "fcp": 1266,
+    "lcp": 1266
   },
   "frames": [
     {
-      "timing": 380,
-      "file": "066060e84af8.jpg"
+      "timing": 379,
+      "file": "f3ade7806bb0.jpg"
     },
     {
-      "timing": 760,
+      "timing": 758,
       "file": "fb089e2cc7a0.jpg"
     },
     {
-      "timing": 1139,
+      "timing": 1137,
       "file": "fb089e2cc7a0.jpg"
     },
     {
-      "timing": 1519,
+      "timing": 1517,
       "file": "d517a4be562a.jpg"
     },
     {
-      "timing": 1899,
+      "timing": 1896,
       "file": "e622c0e94f43.jpg"
     },
     {
-      "timing": 2279,
+      "timing": 2275,
       "file": "9a108c3db7cd.jpg"
     },
     {
-      "timing": 2658,
+      "timing": 2654,
       "file": "9a108c3db7cd.jpg"
     },
     {
-      "timing": 3038,
+      "timing": 3033,
       "file": "e43ab6a6b021.jpg"
     }
   ],
